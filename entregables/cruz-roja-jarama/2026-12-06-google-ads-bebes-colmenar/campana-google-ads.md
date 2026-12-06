@@ -1,19 +1,21 @@
 # Campaña de Google Ads (búsqueda) · Curso de primeros auxilios para bebés y niños · Colmenar Viejo
 
 **Cliente:** Cruz Roja Jarama · **Público:** particulares (B2C) · **Fecha:** 06/12/2026 · **Responsable:** paid-media
-**Estado:** borrador para revisión de `revisor-cumplimiento` y validación del cliente. No lanzar hasta cerrar los `[VERIFICAR]` críticos (sección 10).
+**Estado: revisado por cumplimiento (APTO CON CAMBIOS aplicados) · 06/12/2026 · bloqueantes en sección 10**
+No lanzar hasta cerrar todos los **BLOQUEANTES** de la sección 10. Los dos primeros son la confirmación del producto B2C y la autorización de la entidad y la marca.
 
 ---
 
 ## 1. Resumen ejecutivo y objetivo
 
 - **Qué:** una campaña de búsqueda de Google Ads que capte a madres, padres, futuros padres, abuelos y cuidadores de Colmenar Viejo y alrededores que **ya buscan un curso** de primeros auxilios pediátricos (atragantamiento, RCP del lactante y del niño, fiebre y convulsiones, golpes y quemaduras, prevención de accidentes).
+- **BLOQUEANTE · producto B2C no confirmado:** el perfil del cliente solo describe cursos para empresas. **No existe confirmación** de que haya un curso de primeros auxilios pediátricos para particulares. Sin la confirmación por escrito del cliente (existencia, formato, fechas, lugar, precio o «consultar», certificado), **no se lanza ninguna campaña**.
 - **Supuesto de producto** `[VERIFICAR todo]`: sesión presencial de 3–4 h, en fin de semana, en Colmenar Viejo, grupos reducidos con práctica en maniquí de lactante y de niño, convocatorias mensuales o bimensuales, plazas limitadas. Precio, certificado y formadores sin confirmar: los anuncios tienen versión **sin precio** y sin acreditaciones.
 - **Objetivo principal:** **inscripciones** (plaza reservada o pagada). Objetivo secundario: solicitudes de información cualificadas (formulario, llamada ≥60 s, WhatsApp).
 - **KPI principal (supuesto para validar):** **coste por inscripción (CPA) ≤ 25 €** `[VERIFICAR: ajustar al precio real; regla de la casa: CPA ≤ 30–40 % del precio por plaza]`. KPI de apoyo: coste por lead cualificado ≤ 12 € (supuesto), tasa lead→inscripción ≥ 40 % (supuesto), CTR ≥ 6 %, cuota de impresiones ≥ 60 % en el grupo genérico.
-- **Estructura:** 1 campaña genérica con 5 grupos (genérico, atragantamiento, RCP, futuros padres, abuelos/cuidadores) + 1 campaña pequeña de marca. Solo concordancia de **frase** y **exacta**; nada de concordancia amplia ni Performance Max en esta fase (riesgo de aparecer en búsquedas de urgencia).
+- **Estructura:** 1 campaña genérica con 5 grupos (genérico, atragantamiento, RCP, futuros padres, abuelos/cuidadores) + 1 campaña pequeña de marca, **condicionada** a la autorización escrita de Cruz Roja Española (sección 10). Solo concordancia de **frase** y **exacta**; nada de concordancia amplia ni Performance Max en esta fase (riesgo de aparecer en búsquedas de urgencia).
 - **Presupuesto recomendado:** **15–20 €/día** (≈ 450–600 €/mes) en total; escenarios de 10 €/día y 30 €/día en la sección 2.6.
-- **Principio rector:** **nunca** mostrar un anuncio comercial a alguien que está viviendo una emergencia. Se excluyen las búsquedas de urgencia («se atraganta qué hago», «no respira», «ahora»…) con negativas y no se puja por términos sueltos de síntomas o técnicas (sección 4.3).
+- **Principio rector:** **nunca** mostrar un anuncio comercial a alguien que está viviendo una emergencia. Se excluyen las búsquedas de urgencia («se atraganta qué hago», «no respira», «ahora»…) con negativas y no se puja por términos sueltos de síntomas o técnicas (sección 4.2). La lista NEG_Urgencia tiene que estar **aplicada antes de la primera impresión**.
 - **Antes de lanzar:** confirmar si la entidad tiene acceso a **Google Ad Grants** (Cruz Roja es una ONG): podría financiar parte del tráfico, aunque con reglas propias (sección 8.5).
 
 ---
@@ -51,7 +53,7 @@
 - **Idioma:** español. Opcional: inglés, solo si existe una sesión en inglés `[VERIFICAR]` (hay población expatriada en Tres Cantos); en ese caso, campaña aparte con landing en inglés.
 - **Horario:** 24/7 durante las primeras 3–4 semanas para recoger datos; **pausar el recurso de llamada** fuera del horario de atención `[VERIFICAR horario]`. A partir de la semana 4, ajustar según datos reales: no hay datos propios todavía, así que no se aplican ajustes por hipótesis.
 - **Dispositivos:** todos, sin ajustes al inicio. Lo esperable es que predomine el móvil: la landing y el formulario tienen que ser *mobile-first* y el botón de llamada/WhatsApp tiene que verse bien.
-- **Públicos (solo observación):** añadir en observación los segmentos predefinidos de Google «Estado parental: padres» y «Eventos vitales» si están disponibles. **No** se crean listas propias ni segmentos personalizados basados en el embarazo o la salud (sección 8.2).
+- **Públicos:** solo «Estado parental: padres» (segmento demográfico predefinido de Google), **en observación y sin ajuste de puja**, como dato informativo. **No** se usan «Eventos vitales» ni segmentos de intereses o de mercado. **No** se crean listas propias ni segmentos personalizados basados en el embarazo o la salud (sección 8.2).
 
 ### 2.4 Estrategia de puja por fases
 
@@ -69,7 +71,7 @@
 | Campaña | Nombre | Reparto del presupuesto |
 |---|---|---|
 | Genérica | `GS_B2C_PAuxBebes_Colmenar_Frase-Exacta` | ~85 % |
-| Marca | `GS_B2C_Marca_CruzRoja_PAuxBebes_Colmenar` | ~15 % (2–3 €/día) `[VERIFICAR con Cruz Roja Española si se permite pujar por la marca]` |
+| Marca | `GS_B2C_Marca_CruzRoja_PAuxBebes_Colmenar` | ~15 % (2–3 €/día). **BLOQUEANTE:** no se crea ni se lanza sin la autorización escrita de Cruz Roja Española (nombre, emblema y puja por marca) y sin la autorización de marca en Google Ads. Sin ella, ese presupuesto pasa a la campaña genérica |
 | Prueba de expansión (semana 3+) | `GS_B2C_PAuxBebes_MadridNorte_Test` | Opcional, 5 €/día |
 
 ### 2.6 Presupuesto diario: escenarios
@@ -97,7 +99,7 @@ Los rangos son amplios a propósito: sin datos históricos no se puede afinar. L
 | Genérica | **AG3 · RCP lactante/pediátrica** | "curso rcp lactante", [curso rcp pediátrica] | #rcp | RSA-3 |
 | Genérica | **AG4 · Futuros padres/embarazo** | "primeros auxilios futuros padres", [curso primeros auxilios embarazadas] | #futuros-padres | RSA-4 |
 | Genérica | **AG5 · Abuelos y cuidadores** | "curso primeros auxilios abuelos", [curso primeros auxilios canguros] | #abuelos-cuidadores | RSA-5 |
-| Marca | **AG6 · Marca** | "cruz roja curso primeros auxilios bebés", [cruz roja colmenar viejo cursos] | /curso-primeros-auxilios-bebes | RSA-6 |
+| Marca | **AG6 · Marca** | "cruz roja curso primeros auxilios bebés", [cruz roja jarama cursos] | /curso-primeros-auxilios-bebes | RSA-6 |
 
 URL final única con anclas, o landings específicas si el CMS lo permite `[VERIFICAR web]`.
 
@@ -126,7 +128,8 @@ URL final única con anclas, o landings específicas si el CMS lo permite `[VERI
 | "taller atragantamiento bebés" | [taller atragantamiento bebés] |
 | "curso atragantamiento niños" | [curso atragantamiento niños] |
 | "curso maniobra heimlich bebés" | [curso maniobra de heimlich bebés] |
-| "aprender maniobra heimlich bebé" | [aprender desobstrucción vía aérea bebé] |
+| — | [aprender maniobra heimlich bebé] (**solo exacta**: en frase podría coincidir con variantes de urgencia) |
+| — | [aprender desobstrucción vía aérea bebé] |
 | "curso desobstrucción vía aérea pediátrica" | [taller atragantamiento colmenar viejo] |
 | "taller atragantamiento blw" (prueba; solo si el temario incluye la alimentación complementaria `[VERIFICAR]`) | — |
 
@@ -161,13 +164,16 @@ URL final única con anclas, o landings específicas si el CMS lo permite `[VERI
 | "primeros auxilios cuidadores niños" | [curso primeros auxilios au pair] |
 | "curso primeros auxilios cuidado de niños" | [primeros auxilios para cuidadores de niños] |
 
-**AG6 · Marca (campaña de marca)**
+> Nota AG2: las keywords con «heimlich» se mantienen solo porque recogen lo que busca la gente. En los **anuncios y la landing no se asocia «Heimlich» a lactantes**: se habla de «maniobras de desobstrucción» (la técnica difiere según la edad y se enseña en la práctica presencial, conforme a las Guías ERC 2025 `[VERIFICAR con la coordinación de formación]`).
+
+**AG6 · Marca (campaña de marca) · BLOQUEANTE: solo con autorización escrita (sección 10)**
 | Frase | Exacta |
 |---|---|
 | "cruz roja curso primeros auxilios bebés" | [cruz roja curso primeros auxilios bebés] |
-| "cruz roja primeros auxilios colmenar viejo" | [cruz roja colmenar viejo] |
-| "cruz roja jarama" | [cruz roja tres cantos cursos] |
+| "cruz roja jarama" | [cruz roja jarama cursos] |
 | "cruz roja curso rcp bebés" | [cruz roja curso primeros auxilios niños] |
+
+> Se han eliminado «cruz roja colmenar viejo» y «cruz roja tres cantos cursos»: solo se usa la **denominación confirmada** de la entidad (de momento «Cruz Roja Jarama» `[VERIFICAR denominación exacta]`). No se puja por denominaciones locales que puedan corresponder a otras estructuras de la organización.
 
 ---
 
@@ -194,12 +200,24 @@ Concordancia de frase:
 
 > ahora, ahora mismo, urgente, urgencia, emergencia, qué hago, que hago, qué hacer, que hacer, qué debo hacer, se atraganta, se está atragantando, se ha atragantado, atragantado, se ahoga, se está ahogando, no respira, no puede respirar, respira mal, se ha tragado, ha tragado, se tragó, tragado, se pone morado, morado, azul, inconsciente, no reacciona, se ha desmayado, convulsiona, está convulsionando, convulsión febril qué hacer, fiebre alta, 40 de fiebre, 39 de fiebre, se ha caído, se ha golpeado la cabeza, golpe en la cabeza, chichón, se ha quemado, quemadura qué poner, qué poner, sangra, sangrado, llamar al 112, 112, 061, teléfono emergencias, toxicología, intoxicación, se ha bebido, se ha comido, pila de botón, mi bebé, mi hijo, mi hija, mi niño, mi niña
 
+**Ampliación tras la revisión de cumplimiento (variantes sin tilde, tiempos verbales y búsquedas de procedimiento):**
+
+> mi bebe, se esta atragantando, se atragantó, se atraganto, atragantando, atragantandose, atragantándose, se esta ahogando, ahogando, ahogandose, ahogándose, que debo hacer, se trago, se ha caido, esta convulsionando, convulsionando, convulsion febril que hacer, quemadura que poner, que poner, intoxicacion, telefono emergencias, ayuda, socorro, como hacer, cómo hacer, como se hace, cómo se hace, paso a paso, pasos
+
+**Comprobación de conflictos con las keywords positivas (hecha):**
+- Ninguna negativa nueva aparece dentro de una keyword positiva. «atragantando», «atragantándose» y «atragantandose» son palabras distintas de «atragantamiento» y, en concordancia de frase, Google compara palabras completas, así que «curso atragantamiento bebés» no se bloquea.
+- «ayuda» y «socorro» no aparecen en ninguna positiva. «socorro» ≠ «socorrista»/«socorrismo» (ya en NEG_Calidad).
+- «paso a paso» y «pasos» solo aparecen en textos de anuncio («Llamada al 112 paso a paso», «Explicado paso a paso»). Las negativas filtran **consultas**, no textos de anuncio, así que no hay conflicto.
+- «aprender maniobra heimlich bebé» pasa a **solo exacta** (sección 3.2). En frase habría coincidido con consultas como «aprender maniobra heimlich bebé paso a paso ahora», que aun así quedarían bloqueadas por las negativas.
+- Riesgo residual aceptado: «como hacer» o «pasos» bloquean algunas consultas formativas («cómo hacer un curso de RCP bebé»). Es un volumen marginal.
+
 **Decisión y justificación:**
 1. **Se excluyen todas las búsquedas de urgencia y las informativas en primera persona.** Una persona que busca «mi bebé se atraganta qué hago» necesita llamar al **112** y seguir las instrucciones del operador, no ver un anuncio de un curso. Un anuncio comercial en ese momento ocupa espacio sobre la información útil, retrasa y daña la marca de una organización humanitaria. Además, convierte muy mal.
 2. **No se puja por síntomas ni técnicas sueltas** («maniobra de heimlich bebé», «rcp bebé pasos», «convulsión febril»), aunque el volumen sea alto: son consultas mixtas (aprendizaje y emergencia) y no se pueden separar. Solo se puja con modificadores de formación («curso», «taller», «aprender», «clase»).
 3. **Sin concordancia amplia, DSA ni Performance Max** en esta fase, porque no permiten garantizar el punto 1.
 4. **Vía responsable para la demanda informativa (no urgente):** el contenido orgánico (blog/SEO con el `redactor-contenidos` y `seo-local`) sobre prevención, con el 112 siempre en primer lugar y una invitación al curso, sin anuncios.
-5. **Control:** revisar el informe de términos de búsqueda 2 veces por semana durante el primer mes. Cualquier consulta con señal de urgencia se añade de inmediato a NEG_Urgencia.
+5. **BLOQUEANTE:** NEG_Urgencia se asocia a todas las campañas **antes de la primera impresión** (se comprueba en la checklist de la semana 0).
+6. **Control:** revisar el informe de términos de búsqueda 2 veces por semana durante el primer mes. Cualquier consulta con señal de urgencia se añade de inmediato a NEG_Urgencia.
 
 > Efecto secundario aceptado: «mi hijo», «ahora» o «qué hacer» bloquearán algunas consultas válidas (p. ej., «curso primeros auxilios para mi hijo»). El volumen perdido es pequeño y la prioridad es no aparecer nunca en una urgencia.
 
@@ -235,7 +253,7 @@ Para que cada consulta caiga en el grupo con el anuncio más relevante (concorda
 | C4 | Práctica con maniquíes | 22 | [V] material |
 | C5 | Sesión de fin de semana | 23 | [V] formato |
 | C6 | Actúa con calma y seguridad | 27 | |
-| C7 | Formación Cruz Roja | 19 | [V] uso de marca |
+| C7 | Formación Cruz Roja | 19 | [V] uso de marca: **se retira sin autorización escrita** |
 | C8 | Reserva tu plaza | 16 | |
 | C9 | Para madres, padres y abuelos | 29 | |
 | C11 | Aprende a actuar en casa | 24 | |
@@ -243,8 +261,14 @@ Para que cada consulta caiga en el grupo con el anuncio más relevante (concorda
 | C13 | Grupos reducidos | 16 | [V] |
 | C14 | Consulta próximas fechas | 24 | |
 | C15 | Preguntas resueltas en clase | 28 | |
+| C16 | Para familias y cuidadores | 26 | Alterna con C9 |
+| C17 | Según las Guías ERC 2025 | 24 | [V] solo con validación **escrita** del temario |
 
-**Variantes con precio (solo cuando esté confirmado):** «Precio: XX € por persona» (24 con dos cifras; 25 con tres) [V]. Descripción tipo: «Precio por persona: XX €. Incluye práctica con maniquíes y material de apoyo.» (77 con dos cifras) [V]. **Todos los RSA funcionan sin precio**: no lo incluyen por defecto.
+> «Según las Guías ERC 2025» indica que el contenido sigue esas recomendaciones. **Nunca** se escribe «acreditado por ERC» ni «avalado por ERC».
+
+**Variantes con precio (solo cuando esté confirmado):** titular «Precio final: XX € por persona» (30 con dos cifras, en el límite). **Con un precio de tres cifras no cabe (31)**: en ese caso, «Precio final: XXX €» (19). Descripción tipo: «Precio final por persona: XX €. Incluye práctica con maniquíes y material de apoyo.» (83 con dos cifras; 84 con tres) [V]. El precio, con la misma redacción («precio final») e importe **idéntico en la landing**. **Todos los RSA funcionan sin precio**: no lo incluyen por defecto.
+
+> **Sin autorización de marca** se retiran de todos los RSA: C7 «Formación Cruz Roja», la descripción D3 «Formadores de Cruz Roja…» (RSA-1 y RSA-6) y el destacado «Formación Cruz Roja». Además, **no se lanza RSA-6** ni la campaña de marca. Para sustituir D3, usar la variante sin marca «Explicaciones claras y mucha práctica, a tu ritmo. Resuelve tus dudas en clase.» (79).
 
 ### 5.1 RSA-1 · AG1 Curso bebés/niños (genérico)
 
@@ -262,17 +286,19 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta visible: `/primeros-auxilios
 | 8 | Prevención de accidentes | 24 | |
 | 9 | Actúa con calma y seguridad | 27 | |
 | 10 | Plazas limitadas por grupo | 26 | [V] |
-| 11 | Sesión de fin de semana | 23 | [V] |
-| 12 | Práctica con maniquíes | 22 | [V] |
-| 13 | Formación Cruz Roja | 19 | [V] |
+| 11 | Aprende a actuar en casa | 24 | (sustituye a «Sesión de fin de semana») |
+| 12 | Consulta próximas fechas | 24 | (sustituye a «Práctica con maniquíes») |
+| 13 | Formación Cruz Roja | 19 | [V] marca |
 | 14 | Reserva tu plaza | 16 | |
 | 15 | Cerca de Tres Cantos | 20 | |
+
+Titulares limpios (sin [V]): 11 de 15.
 
 | # | Descripción | Car. |
 |---|---|---|
 | D1 | Atragantamiento, RCP del lactante y del niño, fiebre, golpes y quemaduras. Con práctica. | 88 |
 | D2 | Sesión presencial en Colmenar Viejo para familias y cuidadores. Plazas limitadas. | 81 [V] |
-| D3 | Formadores de Cruz Roja te enseñan a actuar con calma. Resuelve tus dudas en clase. | 83 [V] |
+| D3 | Formadores de Cruz Roja te enseñan a actuar con calma. Resuelve tus dudas en clase. | 83 [V] marca: sin autorización, usar «Explicaciones claras y mucha práctica, a tu ritmo. Resuelve tus dudas en clase.» (79) |
 | D4 | Consulta las próximas fechas y reserva tu plaza en la web. Te confirmamos por email. | 84 |
 
 ### 5.2 RSA-2 · AG2 Atragantamiento
@@ -287,22 +313,26 @@ URL final: `/curso-primeros-auxilios-bebes#atragantamiento` · Ruta: `/atraganta
 | 4 | Practica con maniquí lactante | 29 | [V] |
 | 5 | Aprende antes de necesitarlo | 28 | |
 | 6 | Prevención en las comidas | 25 | [V] temario |
-| 7 | Según guías ERC 2025 | 20 | [V] contenido alineado con ERC 2025 |
+| 7 | Según las Guías ERC 2025 | 24 | [V] solo con validación escrita del temario |
 | 8 | Curso en Colmenar Viejo | 23 | P2 opc. |
 | 9 | Actúa con calma y seguridad | 27 | |
-| 10 | Plazas limitadas por grupo | 26 | [V] |
-| 11 | Sesión de fin de semana | 23 | [V] |
-| 12 | Formación Cruz Roja | 19 | [V] |
+| 10 | Preguntas resueltas en clase | 28 | (sustituye a «Plazas limitadas por grupo») |
+| 11 | Consulta próximas fechas | 24 | (sustituye a «Sesión de fin de semana») |
+| 12 | Formación Cruz Roja | 19 | [V] marca |
 | 13 | Reserva tu plaza | 16 | |
-| 14 | Para madres, padres y abuelos | 29 | |
+| 14 | Para familias y cuidadores | 26 | (alterna con «Para madres, padres y abuelos») |
 | 15 | Cerca de Tres Cantos | 20 | |
+
+Titulares limpios (sin [V]): 11 de 15.
 
 | # | Descripción | Car. |
 |---|---|---|
 | D1 | Aprende las maniobras ante un atragantamiento en bebés y niños, con práctica guiada. | 84 |
 | D2 | Practicarás con maniquíes de lactante y de niño hasta ganar confianza. | 70 [V] |
 | D3 | Sesión presencial en Colmenar Viejo para familias y cuidadores. Plazas limitadas. | 81 [V] |
-| D4 | Incluye prevención de accidentes en casa y cómo actuar hasta que llegue el 112. | 79 |
+| D4 | Incluye prevención en casa y qué hacer tras llamar al 112 mientras llega la ayuda. | 82 |
+
+> Nota (rigor sanitario): en este RSA y en la landing **no se asocia «Heimlich» a lactantes**. Se habla de «maniobras de desobstrucción», porque la técnica cambia según la edad y se enseña en la práctica.
 
 ### 5.3 RSA-3 · AG3 RCP lactante/pediátrica
 
@@ -315,7 +345,7 @@ URL final: `/curso-primeros-auxilios-bebes#rcp` · Ruta: `/rcp` / `/lactante`
 | 3 | Reanimación para bebés | 22 | |
 | 4 | RCP básica pediátrica | 21 | |
 | 5 | Practica con maniquí lactante | 29 | [V] |
-| 6 | Según guías ERC 2025 | 20 | [V] |
+| 6 | Según las Guías ERC 2025 | 24 | [V] solo con validación escrita del temario |
 | 7 | Llamada al 112 paso a paso | 26 | |
 | 8 | Primeros auxilios para bebés | 28 | |
 | 9 | Actúa con calma y seguridad | 27 | |
@@ -344,7 +374,7 @@ URL final: `/curso-primeros-auxilios-bebes#futuros-padres` · Ruta: `/futuros-pa
 | 3 | Ideal durante el embarazo | 25 | |
 | 4 | Ven en pareja o en familia | 26 | [V] si se admiten acompañantes |
 | 5 | Más tranquilidad en casa | 24 | |
-| 6 | Primeros meses con seguridad | 28 | |
+| 6 | Primeros meses con confianza | 28 | |
 | 7 | Aprende antes de necesitarlo | 28 | |
 | 8 | Primeros auxilios para bebés | 28 | P1 |
 | 9 | Curso en Colmenar Viejo | 23 | P2 opc. |
@@ -395,15 +425,17 @@ URL final: `/curso-primeros-auxilios-bebes#abuelos-cuidadores` · Ruta: `/abuelo
 
 > No se promete que el curso «sirva para trabajar de canguro» ni que dé una acreditación profesional.
 
-### 5.6 RSA-6 · AG6 Marca
+### 5.6 RSA-6 · AG6 Marca · **BLOQUEANTE: no se lanza sin la marca confirmada**
+
+Requiere la acreditación de la entidad, la autorización escrita de Cruz Roja Española (nombre, emblema y puja por marca) y la autorización de marca en Google Ads. Se usa **solo la denominación confirmada**. Se ha eliminado «Cruz Roja Colmenar Viejo».
 
 URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 
 | # | Titular | Car. | Pin/nota |
 |---|---|---|---|
-| 1 | Cruz Roja Colmenar Viejo | 24 | P1 [V] denominación |
-| 2 | Cruz Roja: curso para bebés | 27 | P1 [V] |
-| 3 | Cursos Cruz Roja Jarama | 23 | P1 [V] |
+| 1 | Curso en Colmenar Viejo | 23 | (sustituye a «Cruz Roja Colmenar Viejo») |
+| 2 | Cruz Roja: curso para bebés | 27 | P1 [V] marca |
+| 3 | Cursos Cruz Roja Jarama | 23 | P1 [V] denominación confirmada |
 | 4 | Inscripción en la web | 21 | |
 | 5 | Primeros auxilios pediátricos | 29 | |
 | 6 | Atragantamiento, RCP y más | 26 | |
@@ -424,7 +456,9 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 | D3 | Formadores de Cruz Roja te enseñan a actuar con calma. Resuelve tus dudas en clase. | 83 [V] |
 | D4 | Consulta las próximas fechas y reserva tu plaza en la web. Te confirmamos por email. | 84 |
 
-**Segundo RSA por grupo (semana 3):** una variante con el ángulo «fecha concreta» (p. ej., «Próxima sesión: sábado DD/MM» [V]), usando los **personalizadores de anuncios** o la **función de cuenta atrás** `{=COUNTDOWN(...)}` en una descripción hasta el cierre de la inscripción.
+**Segundo RSA por grupo (semana 3):** una variante con el ángulo «fecha concreta» (p. ej., «Próxima sesión: sábado DD/MM» [V]), usando los **personalizadores de anuncios** o la **función de cuenta atrás** `{=COUNTDOWN(...)}` en una descripción.
+
+**Reglas de escasez:** la cuenta atrás **solo** se usa con una **fecha real de cierre de la inscripción** confirmada por el cliente. «Plazas limitadas» solo si el aforo es real, y las **plazas disponibles se mantienen actualizadas en la landing**. Cuando una convocatoria se llena, se retira la cuenta atrás y el mensaje pasa a «próxima fecha». Nada de «últimas plazas» que no sea cierto.
 
 ---
 
@@ -452,7 +486,7 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 | Fin de semana | 13 | [V] |
 | Material de apoyo | 17 | [V] |
 | Certificado de asistencia | 25 | [V] **solo si se entrega** |
-| Formación Cruz Roja | 19 | [V] |
+| Formación Cruz Roja | 19 | [V] **se retira sin autorización escrita de marca** |
 
 **No usar:** «Certificado oficial», «Homologado», «Acreditado», «Bonificable FUNDAE» (no aplica a particulares y no está confirmado), «El mejor curso», «Plazas agotándose».
 
@@ -468,10 +502,14 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 - Vincular el **Perfil de Empresa de Google** de la sede de Colmenar Viejo `[VERIFICAR: existe la ficha, la dirección y si el curso se imparte en esa sede]`. Si el curso se imparte en otro local, no vincular una dirección que pueda confundir.
 
 ### 6.6 Imagen y logotipo
-- Recursos de imagen: foto real de una sesión (familias practicando con un maniquí de lactante, luz natural, sin dramatismo) `[VERIFICAR derechos de imagen y que no aparezcan menores reales identificables]`. El logotipo, conforme al manual de identidad `[VERIFICAR]`.
+- Recursos de imagen: foto real de una sesión (adultos practicando con un maniquí de lactante, luz natural, sin dramatismo). El logotipo, conforme al manual de identidad y solo con autorización de marca `[VERIFICAR]`.
+- **Derechos de imagen:**
+  - Consentimiento **escrito** de cada adulto reconocible, para uso publicitario en Google Ads y en la web.
+  - **Sin menores identificables.** Si excepcionalmente apareciera alguno, hace falta el consentimiento escrito de **ambos progenitores** o tutores.
+  - Las imágenes de bancos, solo con **licencia comercial** que cubra la publicidad. Guardar las licencias y los consentimientos.
 
 ### 6.7 Formulario de clientes potenciales (opcional, **probablemente no disponible**)
-- La política de Google sobre formularios de clientes potenciales excluye los anuncios con contenido **sanitario**. Un curso de primeros auxilios es formación y no un servicio sanitario, pero la revisión automática podría clasificarlo como tal. **Recomendación:** no depender de él. Si se prueba, como mucho 4 campos (nombre, teléfono, email, perfil: futuro padre/madre, madre/padre, abuelo/a, cuidador/a), pregunta de cualificación «¿Para qué fecha te interesa?» y enlace a la política de privacidad. **Nunca** preguntar por la salud del bebé.
+- La política de Google sobre formularios de clientes potenciales excluye los anuncios con contenido **sanitario**. Un curso de primeros auxilios es formación y no un servicio sanitario, pero la revisión automática podría clasificarlo como tal. **Recomendación:** no depender de él. Si se prueba, como mucho 4 campos (nombre, teléfono, email y el campo opcional «¿Para quién es la plaza?» de la sección 7.1), pregunta de cualificación «¿Para qué fecha te interesa?» y enlace a la política de privacidad. **Nunca** preguntar por el embarazo ni por la salud del bebé.
 - Alternativa: **recurso de mensajes / WhatsApp** si está disponible en la cuenta `[VERIFICAR]`.
 
 ---
@@ -480,18 +518,23 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 
 ### 7.1 Estructura recomendada de la landing (mobile-first)
 
-1. **Banda superior fija y discreta:** «¿Emergencia ahora? Llama al **112**.» (con enlace `tel:112`). Es coherente con la política de urgencias de la sección 4.2 y con las reglas de la casa.
-2. **Hero:** H1 «Curso de primeros auxilios para bebés y niños en Colmenar Viejo» + subtítulo capacitador («Aprende a actuar con calma ante un atragantamiento, una RCP o una fiebre alta») + **próxima fecha** + botón «Reservar plaza» + botones secundarios de llamada/WhatsApp.
+1. **Banda superior fija y discreta:** «¿Emergencia ahora? Llama al **112**.» (con enlace `tel:112`). Es coherente con la política de urgencias de la sección 4.2 y con las reglas de la casa. **Accesibilidad:** contraste de texto ≥ 4,5:1, objetivo táctil ≥ 24 × 24 px y `aria-label="Llamar al 112"` en el enlace.
+2. **Hero:** H1 «Curso de primeros auxilios para bebés y niños en Colmenar Viejo» + subtítulo capacitador: «Aprende a actuar con calma ante un atragantamiento, una parada cardiorrespiratoria y otras situaciones frecuentes en casa» + **próxima fecha** + botón «Reservar plaza» + botones secundarios de llamada/WhatsApp.
 3. **Para quién:** futuros padres · madres y padres · abuelos · canguros y cuidadores (con las anclas usadas en los anuncios).
-4. **Qué aprenderás:** temario en 5–6 puntos `[VERIFICAR con la coordinación de formación; alineado con ERC 2025]`. **Sin instrucciones técnicas** en la página (no enseñar la maniobra por escrito): remitir a la práctica presencial y al 112.
+4. **Qué aprenderás:** temario en 5–6 puntos `[VERIFICAR con la coordinación de formación; alineado con ERC 2025]`. **Sin instrucciones técnicas** en la página (no enseñar la maniobra por escrito): remitir a la práctica presencial y al 112. **No asociar «Heimlich» a lactantes**: usar «maniobras de desobstrucción».
 5. **Formato:** duración, lugar con mapa, horario, tamaño del grupo, material, si se puede venir con el bebé, accesibilidad y aparcamiento `[VERIFICAR todo]`.
-6. **Fechas y plazas:** calendario con las plazas disponibles por convocatoria.
-7. **Precio y qué incluye** `[VERIFICAR]`, o «Consulta el precio» si no se publica.
+6. **Fechas y plazas:** calendario con las plazas disponibles por convocatoria, **actualizadas** (coherentes con «plazas limitadas» y con la cuenta atrás de los anuncios).
+7. **Precio y qué incluye** `[VERIFICAR]`, o «Consulta el precio» si no se publica. Si se anuncia, la redacción «Precio final: XX € por persona» y el importe tienen que coincidir con los del anuncio.
 8. **Quién imparte:** formadores de Cruz Roja `[VERIFICAR perfil y redacción permitida]`.
 9. **Confianza:** opiniones reales del Perfil de Empresa (solo reales y con consentimiento), datos de la organización. Sin testimonios inventados.
 10. **FAQ:** ¿necesito conocimientos?, ¿puedo ir con mi bebé?, ¿qué pasa si no puedo asistir?, ¿se entrega un certificado? `[VERIFICAR]`, ¿hay sesiones para colegios o escuelas infantiles? (derivar al B2B).
-11. **Formulario corto** (nombre, email, teléfono, convocatoria, perfil, casilla de privacidad + casilla **separada y opcional** de comunicaciones comerciales) → página de **/gracias**.
-12. **Rendimiento:** LCP < 2,5 s en móvil, sin pop-ups intrusivos y con el chatbot existente sin tapar el CTA.
+11. **Formulario corto:**
+    - Campos: nombre, email, teléfono y convocatoria.
+    - Campo **opcional** «¿Para quién es la plaza?», con las opciones *Para mí* / *Para mí y otra persona* / *Para un familiar o cuidador/a*. **Sin opción de embarazo.** Este campo **no se envía a Google** (ni en las conversiones mejoradas ni en la importación offline) ni se usa para crear audiencias: solo sirve para organizar los grupos.
+    - Casilla de privacidad + casilla **separada y opcional** de comunicaciones comerciales.
+    - Al enviar → página de **/gracias**.
+12. **Aviso legal** accesible desde el pie (LSSI art. 10): denominación social, NIF, domicilio, datos de contacto (email y teléfono) y datos registrales si procede `[VERIFICAR con la entidad]`.
+13. **Rendimiento:** LCP < 2,5 s en móvil, sin pop-ups intrusivos y con el chatbot existente sin tapar el CTA.
 
 ### 7.2 Conversiones
 
@@ -522,10 +565,11 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 
 ### 7.4 Consent Mode v2 y RGPD
 
-- **CMP certificada** por Google (lista de partners de CMP) con un banner que permita aceptar, rechazar y configurar con el mismo esfuerzo, y revocar el consentimiento igual de fácil.
-- **Consent Mode v2 en modo avanzado:** valores por defecto `denied` para `ad_storage`, `analytics_storage`, `ad_user_data` y `ad_personalization` **antes** de cualquier etiqueta; actualización según la elección del usuario. **No bloquear la carga de la etiqueta de Google** hasta la interacción (Google lo desaconseja porque impide verificar el consentimiento); dejar que Consent Mode gestione el comportamiento.
+- **CMP, preferiblemente del programa de partners de CMP de Google**, con un banner que permita aceptar, rechazar y configurar con el mismo esfuerzo, y revocar el consentimiento igual de fácil.
+- **Consent Mode v2 en modo BÁSICO por defecto:** las etiquetas de Google no se cargan hasta que el usuario acepta. Con la aceptación se envían `ad_storage`, `analytics_storage`, `ad_user_data` y `ad_personalization` según su elección. Es la opción más conservadora con el RGPD, a cambio de perder el modelado de conversiones de quienes rechazan.
+- **Modo avanzado** (valores por defecto `denied` y carga de la etiqueta antes del consentimiento con pings sin cookies, lo que permite el modelado): **solo con un informe favorable y por escrito del DPD** de la organización `[VERIFICAR]`. Google recomienda el modo avanzado para verificar el consentimiento y modelar, pero la decisión jurídica corresponde al DPD.
 - **Conversiones mejoradas** (email/teléfono con hash): solo con `ad_user_data = granted` y con mención en la política de privacidad `[VERIFICAR con el DPD]`.
-- **Formulario:** información básica de protección de datos (responsable, finalidad, base jurídica, derechos y enlace a la política); casilla de privacidad no premarcada; **casilla separada y opcional** para comunicaciones comerciales (LSSI art. 21). **Minimización:** no recoger datos de salud del bebé ni de la embarazada; como mucho la edad del bebé por tramos si sirve para asignar el grupo `[VERIFICAR necesidad]`.
+- **Formulario:** información básica de protección de datos (responsable, finalidad, base jurídica, derechos y enlace a la política); casilla de privacidad no premarcada; **casilla separada y opcional** para comunicaciones comerciales (LSSI art. 21). **Minimización:** no recoger datos de salud del bebé ni el embarazo; el campo «¿Para quién es la plaza?» es opcional y no sale del CRM. Aviso legal (LSSI art. 10) en la landing (sección 7.1).
 - Sin **remarketing ni Customer Match** basados en el interés por el embarazo o la salud (sección 8.2). Remarketing de visitantes de la landing: **no** al inicio (el contenido es sensible y el volumen es bajo).
 - Revisión final del texto legal: `revisor-cumplimiento` + DPD de la organización.
 
@@ -536,10 +580,11 @@ URL final: `/curso-primeros-auxilios-bebes` · Ruta: `/cruz-roja` / `/bebes`
 | Política | ¿Afecta? | Qué implica para esta campaña |
 |---|---|---|
 | **Atención sanitaria y medicamentos** | **Bajo riesgo** | Regula medicamentos, servicios farmacéuticos, productos sanitarios no aprobados, etc. Un **curso de formación** en primeros auxilios no es un servicio sanitario ni promociona medicamentos. Precauciones: no mencionar fármacos (paracetamol, ibuprofeno…) en anuncios ni en la landing promocionada, y no prometer resultados clínicos. Los fármacos están en las negativas para no aparecer en esas consultas. |
-| **Salud en la publicidad personalizada** (categorías sensibles) | **Sí, en las audiencias** | El embarazo y la salud son categorías sensibles: **no** se pueden usar listas propias del anunciante (remarketing, Customer Match) ni segmentos personalizados basados en ellas. Las **keywords de búsqueda** (segmentación contextual) sí se permiten. Los públicos predefinidos de Google se pueden usar en observación. No crear audiencias tipo «embarazadas» ni «padres de bebés con…». |
+| **Salud en la publicidad personalizada** (categorías sensibles) | **Sí, en las audiencias** | El embarazo y la salud son categorías sensibles: **no** se pueden usar listas propias del anunciante (remarketing, Customer Match) ni segmentos personalizados basados en ellas. Las **keywords de búsqueda** (segmentación contextual) sí se permiten. Solo se usa «Estado parental» en observación y sin ajuste de puja; no se usa «Eventos vitales». No crear audiencias tipo «embarazadas» ni «padres de bebés con…». |
 | **Requisitos de los formularios de clientes potenciales** | **Posible** | Los anuncios con contenido sanitario no pueden usar formularios de clientes potenciales; además, se exige verificación del anunciante y un enlace a la política de privacidad. Considerarlo opcional y no crítico (sección 6.7). |
 | **Prácticas engañosas / afirmaciones poco fiables** | **Sí** | No afirmar «certificado oficial», «homologado» ni «acreditado» sin respaldo; nada de urgencia falsa («últimas plazas» si no es cierto); el precio del anuncio tiene que coincidir con el de la landing. |
-| **Marcas comerciales** y uso del nombre «Cruz Roja» | **Sí** | El nombre y el emblema de la Cruz Roja están especialmente protegidos (Convenios de Ginebra y normativa española); su uso depende del manual de identidad de la organización. Confirmar con comunicación que la asamblea local puede anunciarse con la marca y pujar por ella sin chocar con las campañas de Cruz Roja Española `[VERIFICAR]`. |
+| **Marcas comerciales** y uso del nombre «Cruz Roja» | **Sí · BLOQUEANTE** | El nombre y el emblema de la Cruz Roja están especialmente protegidos (Convenios de Ginebra y normativa española). Antes de usarlos hacen falta: (1) la **acreditación** de que la entidad anunciante es la estructura autorizada; (2) la **autorización escrita de Cruz Roja Española** para usar el nombre y el emblema y pujar por la marca; (3) la **autorización de marca en Google Ads** (el titular autoriza la cuenta). Solo la denominación confirmada (se elimina «Cruz Roja Colmenar Viejo»). **Sin autorización:** se retiran C7, D3 y el destacado con marca, y no se lanzan RSA-6 ni la campaña de marca. |
+| **Prácticas engañosas: rigor sanitario** | Sí | «Según las Guías ERC 2025» solo con el temario validado por escrito; nunca «acreditado por ERC». «Certificado de asistencia», solo si se confirma que se entrega. |
 | **Editorial y estilo** | Sí | Sin «!» en los titulares, sin mayúsculas abusivas ni símbolos repetidos y con una ortografía correcta (revisada). |
 | **Destino** | Sí | La landing tiene que funcionar en móvil, sin muros de registro, con la información de contacto visible y la política de privacidad accesible. |
 | **Verificación del anunciante** | Sí | Completar la verificación de identidad o de la organización en la cuenta antes del lanzamiento. |
@@ -555,9 +600,9 @@ Si la entidad (o Cruz Roja Española con una cuenta local) tiene **Google Ad Gra
 ### 9.1 Plan de 4 semanas (desde el lanzamiento)
 
 **Semana 0 (preparación, antes del lanzamiento)**
-- Cerrar los `[VERIFICAR]` críticos (fechas, lugar, duración, precio o «consultar», certificado, uso de marca, teléfono, web).
+- Cerrar todos los **BLOQUEANTES** de la sección 10 (producto B2C, entidad y marca, NEG_Urgencia, temario ERC 2025, certificado, textos legales/DPD, precio/teléfono/verificación, landing).
 - Implementar la CMP, Consent Mode v2, la etiqueta de Google, las conversiones y el número de desvío; **probar** cada conversión con Tag Assistant y una inscripción de prueba.
-- Crear las listas NEG_Calidad y NEG_Urgencia y asociarlas a las dos campañas.
+- Crear las listas NEG_Calidad y NEG_Urgencia y asociarlas a todas las campañas. **Comprobar que NEG_Urgencia está aplicada antes de activar la campaña** (antes de la primera impresión).
 - Planificador de palabras clave: comprobar el volumen y la puja de primera página para los municipios elegidos y ajustar el CPC máx.
 
 **Semana 1 · Arranque y control de consultas**
@@ -603,38 +648,36 @@ Si la entidad (o Cruz Roja Española con una cuenta local) tiene **Google Ad Gra
 
 ## 10. Lista de `[VERIFICAR]`
 
-**Críticos (bloquean el lanzamiento)**
-1. Existencia y formato del curso: presencial, duración (¿3–4 h?), días (¿fin de semana?), frecuencia de las convocatorias y fechas concretas.
-2. Lugar exacto de impartición en Colmenar Viejo (dirección, accesibilidad, aparcamiento, ¿se puede ir con el bebé?).
-3. Precio por persona/pareja, qué incluye y si se publica en los anuncios. Mientras no se confirme, se usan los copys sin precio.
-4. Certificación: ¿se entrega un certificado de asistencia? Redacción exacta permitida. **No** usar «oficial», «homologado» ni «acreditado» sin confirmarlo.
-5. Uso del nombre y el emblema «Cruz Roja» / «Cruz Roja Jarama» en los anuncios y permiso para pujar por la marca (manual de identidad y coordinación con Cruz Roja Española).
-6. Temario real (atragantamiento, RCP del lactante y del niño, fiebre y convulsiones, golpes y quemaduras, prevención) y alineación con las **Guías ERC 2025**, validada por la coordinación de formación.
-7. Web/landing: URL, CMS, posibilidad de anclas o páginas por público, página de /gracias.
-8. Teléfono, horario de atención y número de WhatsApp.
-9. CMP, Consent Mode v2, política de privacidad y textos legales del formulario (DPD).
-10. Verificación del anunciante en Google Ads.
+**BLOQUEANTES (sin ellos no se lanza nada)**
+1. **Producto B2C:** confirmación escrita del cliente de que existe el curso de primeros auxilios pediátricos para particulares, con su formato, duración, días, fechas concretas, frecuencia y lugar exacto en Colmenar Viejo (dirección, accesibilidad, ¿se puede ir con el bebé?). El perfil actual solo recoge cursos B2B.
+2. **Entidad y marca:** (a) acreditación de que la entidad anunciante es la estructura autorizada y su **denominación exacta** (de momento «Cruz Roja Jarama»; se elimina «Cruz Roja Colmenar Viejo»); (b) **autorización escrita de Cruz Roja Española** para usar el nombre y el emblema y pujar por la marca; (c) **autorización de marca en Google Ads**. Sin esto se retiran C7, D3 y el destacado «Formación Cruz Roja», y no se lanzan RSA-6 ni la campaña de marca.
+3. **NEG_Urgencia** (lista original + ampliación) asociada a todas las campañas **antes de la primera impresión**.
+4. **Temario validado contra las Guías ERC 2025** por escrito, por la coordinación de formación. Es condición para usar «Según las Guías ERC 2025» (nunca «acreditado por ERC») y los titulares de temario (fiebre, golpes, quemaduras, prevención).
+5. **Redacción del certificado:** solo «certificado de asistencia», y solo si se confirma que se entrega. Nunca «oficial», «homologado» ni «acreditado».
+6. **Textos legales y DPD:** política de privacidad, cláusulas del formulario, casilla comercial separada, aviso legal LSSI art. 10 (denominación, NIF, domicilio, contacto), CMP y elección de modo de Consent Mode (básico por defecto; avanzado solo con informe favorable del DPD).
+7. **Precio, teléfono y verificación del anunciante:** precio final o decisión de no publicarlo (si se publica, idéntico en anuncio y landing); teléfono, horario y WhatsApp; verificación del anunciante en Google Ads completada.
+8. Web/landing operativa: URL, anclas o páginas por público, página de /gracias, plazas actualizadas y banda 112 accesible.
 
-**Importantes (antes de la semana 2)**
-11. Tamaño del grupo («grupos reducidos», «plazas limitadas»).
-12. Material: maniquíes de lactante y de niño, material de apoyo.
-13. Perfil de los formadores y redacción permitida («formadores de Cruz Roja»).
-14. Edades que cubre el curso (bebés, niños pequeños… ¿hasta qué edad?).
-15. Si se admiten parejas o acompañantes y si hay precio por pareja.
-16. «Sin conocimientos previos»: confirmarlo.
-17. Perfil de Empresa de Google: existencia, dirección y reseñas reales.
-18. CRM o herramienta para registrar leads e inscripciones e importar conversiones offline.
-19. Valor de cada tipo de conversión (depende del precio).
-20. KPI objetivo: CPA ≤ 25 € por inscripción (supuesto) y coste por lead cualificado ≤ 12 € (supuesto).
+**Importantes (antes de la semana 2; mientras tanto, los textos [V] relacionados se retiran)**
+9. Tamaño del grupo y aforo real («grupos reducidos», «plazas limitadas»); fecha real de cierre de la inscripción para la cuenta atrás.
+10. Material: maniquíes de lactante y de niño, material de apoyo.
+11. Perfil de los formadores y redacción permitida («formadores de Cruz Roja», sujeto al bloqueante 2).
+12. Edades que cubre el curso (bebés, niños pequeños… ¿hasta qué edad?).
+13. Si se admiten parejas o acompañantes y si hay precio por pareja.
+14. «Sin conocimientos previos»: confirmarlo.
+15. Perfil de Empresa de Google: existencia, dirección y reseñas reales.
+16. CRM o herramienta para registrar leads e inscripciones e importar conversiones offline (sin enviar a Google el campo «¿Para quién es la plaza?»).
+17. Valor de cada tipo de conversión (depende del precio).
+18. KPI objetivo: CPA ≤ 25 € por inscripción (supuesto) y coste por lead cualificado ≤ 12 € (supuesto).
+19. Derechos de imagen: consentimientos escritos de adultos reconocibles, sin menores identificables (si aparecen, consentimiento de ambos progenitores) y licencias comerciales de los bancos de imágenes.
 
 **A validar con datos**
-21. CPC y volumen reales en los municipios elegidos (Planificador de palabras clave); límite de CPC máx. de 1,20 €.
-22. Distancias y radio de influencia real (códigos postales de los inscritos).
-23. Estacionalidad (Google Trends + histórico del cliente).
-24. Existencia de una sesión en inglés, de una versión online o de una tarjeta regalo.
-25. Acceso a Google Ad Grants.
-26. Elegibilidad del formulario de clientes potenciales y del recurso de mensajes en la cuenta.
-27. Derechos de imagen de las fotos de sesiones (sin menores identificables).
+20. CPC y volumen reales en los municipios elegidos (Planificador de palabras clave); límite de CPC máx. de 1,20 €.
+21. Distancias y radio de influencia real (códigos postales de los inscritos).
+22. Estacionalidad (Google Trends + histórico del cliente).
+23. Existencia de una sesión en inglés, de una versión online o de una tarjeta regalo.
+24. Acceso a Google Ad Grants.
+25. Elegibilidad del formulario de clientes potenciales y del recurso de mensajes en la cuenta.
 
 ---
 
