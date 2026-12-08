@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1131" width="210mm" height="297mm">
+<rect width="800" height="1131" fill="#fff"/>
+<g fill="#fff" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="22" y="22" width="756" height="1087" rx="40" fill="none" stroke-width="5"/>
+<text x="400.0" y="128" text-anchor="middle" font-family="'Arial Rounded MT Bold','Arial Black','Inter','DejaVu Sans',sans-serif" font-weight="900" font-size="70" stroke-width="4" letter-spacing="2">Mi botiquín</text>
+
+<polygon points="90.0,182.0 97.4,199.8 116.6,201.3 102.0,213.9 106.5,232.7 90.0,222.6 73.5,232.7 78.0,213.9 63.4,201.3 82.6,199.8"/><polygon points="710.0,193.0 715.8,207.0 730.9,208.2 719.4,218.1 722.9,232.8 710.0,224.9 697.1,232.8 700.6,218.1 689.1,208.2 704.2,207.0"/><polygon points="700.0,316.0 703.7,324.9 713.3,325.7 706.0,331.9 708.2,341.3 700.0,336.3 691.8,341.3 694.0,331.9 686.7,325.7 696.3,324.9"/><polygon points="110.0,326.0 113.7,334.9 123.3,335.7 116.0,341.9 118.2,351.3 110.0,346.3 101.8,351.3 104.0,341.9 96.7,335.7 106.3,334.9"/>
+<!-- asa -->
+<path fill-rule="evenodd" d="M330,375 v-50 a30,30 0 0 1 30,-30 h80 a30,30 0 0 1 30,30 v50 z M358,375 v-38 a12,12 0 0 1 12,-12 h60 a12,12 0 0 1 12,12 v38 z"/>
+<!-- caja -->
+<rect x="205" y="370" width="390" height="310" rx="32"/>
+<path d="M205,435 H595" fill="none"/>
+<rect x="250" y="418" width="44" height="34" rx="8"/><rect x="506" y="418" width="44" height="34" rx="8"/>
+<path d="M400.0,642.0 C318.0,588.7 305.7,514.9 354.9,498.5 C379.5,490.3 395.9,506.7 400.0,523.1 C404.1,506.7 420.5,490.3 445.1,498.5 C494.3,514.9 482.0,588.7 400.0,642.0 Z"/>
+<!-- suero -->
+<rect x="58" y="430" width="90" height="185" rx="18"/>
+<rect x="80" y="400" width="46" height="36" rx="6"/>
+<rect x="74" y="378" width="58" height="26" rx="6"/>
+<rect x="72" y="490" width="62" height="70" rx="8"/>
+<!-- termómetro -->
+<g transform="translate(690,505) rotate(10)">
+<path d="M-10,60 L-6,120 Q0,130 6,120 L10,60 Z"/>
+<rect x="-32" y="-110" width="64" height="175" rx="26"/>
+<rect x="-20" y="-85" width="40" height="55" rx="6"/>
+<circle cx="0" cy="20" r="13"/>
+</g>
+<!-- tirita, venda, gasas -->
+<g transform="translate(170,800) rotate(-18)"><rect x="-95" y="-32" width="190" height="64" rx="32"/><rect x="-32" y="-24" width="64" height="48" rx="8"/><circle cx="-70" cy="-10" r="3" fill="#000" stroke="none"/><circle cx="-70" cy="10" r="3" fill="#000" stroke="none"/><circle cx="-55" cy="-10" r="3" fill="#000" stroke="none"/><circle cx="-55" cy="10" r="3" fill="#000" stroke="none"/><circle cx="55" cy="-10" r="3" fill="#000" stroke="none"/><circle cx="55" cy="10" r="3" fill="#000" stroke="none"/><circle cx="70" cy="-10" r="3" fill="#000" stroke="none"/><circle cx="70" cy="10" r="3" fill="#000" stroke="none"/></g>
+<g transform="translate(400,805)">
+<path d="M10,-60 h120 v40 h-120 z"/>
+<circle cx="0" cy="0" r="66"/><circle cx="0" cy="0" r="40" fill="none" stroke-width="4"/><circle cx="0" cy="0" r="18"/>
+</g>
+<g transform="translate(640,800) rotate(8)">
+<rect x="-62" y="-62" width="124" height="124" rx="10"/>
+<path d="M-62,-20 h124 M-62,20 h124 M-20,-62 v124 M20,-62 v124" fill="none" stroke-width="3"/>
+</g>
+<g font-family="'Arial Rounded MT Bold','Arial Black','Inter','DejaVu Sans',sans-serif" font-weight="700" font-size="30" fill="#000" stroke="none" text-anchor="middle">
+<text x="103" y="660">suero</text><text x="688" y="660" font-size="26">termómetro</text>
+<text x="170" y="905">tirita</text><text x="440" y="905">venda</text><text x="640" y="905">gasas</text>
+</g>
+
+</g>
+<g font-family="'Arial Rounded MT Bold','Arial Black','Inter','DejaVu Sans',sans-serif" fill="#000">
+<text x="70" y="1025" font-size="28" font-weight="700">Me llamo: ________________________</text>
+<text x="400.0" y="1064" text-anchor="middle" font-size="17">Para mayores: guardad el botiquín en un sitio conocido</text>
+<text x="400.0" y="1086" text-anchor="middle" font-size="17">y fuera del alcance de los más pequeños.</text>
+</g>
+</svg>
