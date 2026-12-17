@@ -64,3 +64,9 @@ Los comandos de `.claude/commands/` ejecutan flujos completos: `/campana`, `/cal
 - 16 de octubre: Día Mundial de la RCP (World Restart a Heart)
 - Septiembre y enero: planificación de formación en empresas y colegios
 - Verano: piscinas, campamentos y monitores de tiempo libre
+
+## Otra empresa en este repositorio: la Escuela
+
+La carpeta `escuela/` es una empresa distinta: una escuela de formación en **innovación y creatividad**.
+Cuando el encargo sea de la Escuela, sigue `escuela/README.md` (sus reglas sustituyen a las de primeros
+auxilios de este archivo) y usa solo los agentes `escuela-*` y los comandos `/escuela-*`.
